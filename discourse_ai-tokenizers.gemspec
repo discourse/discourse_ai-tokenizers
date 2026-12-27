@@ -31,7 +31,7 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency "activesupport", ">= 6.0"
   spec.add_dependency "tiktoken_ruby", "~> 0.0.15"
-  spec.add_dependency "tokenizers", "~> 0.6.3"
+  spec.add_dependency "tokenizers", ">= 0.6.3", "< 0.8"
 
   spec.add_development_dependency "rubocop-discourse", "~> 3.8"
   spec.add_development_dependency "syntax_tree", "~> 6.2.0"
